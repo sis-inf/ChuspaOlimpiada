@@ -117,3 +117,17 @@ La página de Olimpiadas FNI menciona un QR para **acceder al formulario**; esto
 - **Propuesta de plataforma:** flujos digitales individuales y grupales, validaciones automáticas, detección de duplicados, incompatibilidades horarias, cierre automático, pago por QR bancario y comprobantes electrónicos.
 
 Antes de implementar las propuestas, el equipo debe validarlas con los responsables de las Olimpiadas FNI.
+
+## 8. Validaciones en tiempo real
+
+El sistema debe realizar validaciones mientras el usuario completa el formulario de inscripción, antes de confirmar el registro.
+
+- *Identidad:* comprobar que los campos obligatorios estén completos y que el documento de identidad no esté asociado a un registro duplicado.
+- *Grado académico:* verificar que el curso del estudiante corresponda a las categorías permitidas para el área seleccionada.
+- *Inscripciones duplicadas:* comprobar si el estudiante ya está registrado en la misma edición y área.
+- *Máximo de áreas:* actualizar el contador de áreas seleccionadas e impedir que se elija una cuarta área.
+- *Fechas de inscripción:* verificar que el plazo de registro continúe vigente.
+
+Cuando exista un error, el sistema debe mostrar un mensaje claro junto al campo correspondiente y permitir corregirlo sin perder los datos ingresados.
+
+Estas validaciones deben repetirse al confirmar la inscripción para garantizar la consistencia de la información.
