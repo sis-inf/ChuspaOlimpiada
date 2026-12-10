@@ -21,7 +21,7 @@
 | ID | Descripción | Categoría | Estado |
 |---|---|---|---|
 | RNF-001 | Proteger los datos personales de los participantes menores de edad. | Seguridad | Pendiente |
-| RNF-002 | Registrar quién y cuándo crea o modifica cada inscripción (trazabilidad de cambios). | Auditoría | Pendiente |
+| RNF-002 | Registrar automáticamente, para el 100% de las inscripciones creadas o modificadas, el usuario responsable, la fecha y hora de la operación y el tipo de acción realizada. | Auditoría | Pendiente |
 | RNF-003 | Restringir el acceso a la información y a las acciones según el rol del usuario (Tutor, Coordinador o Administrador). | Seguridad | Pendiente |
 
 ## Requerimientos de Sistema
