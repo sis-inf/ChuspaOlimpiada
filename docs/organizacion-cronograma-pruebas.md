@@ -1,5 +1,15 @@
 # Organización y publicación del cronograma de pruebas
 
+## Pasos operativos
+
+El proceso para organizar el cronograma de evaluaciones consta de los siguientes pasos:
+
+1. **Registro inicial:** El Coordinador registra las fechas, sedes y aulas disponibles para las evaluaciones. Véase [Registro de fechas y aulas](#1-registro-de-fechas-y-aulas).
+2. **Asignación de pruebas:** Se asocian las pruebas específicas con sus respectivas disciplinas y etapas de la competencia. Véase [Asociación de pruebas con disciplinas y etapas](#2-asociación-de-pruebas-con-disciplinas-y-etapas).
+3. **Verificación de conflictos:** El sistema verifica automáticamente que no existan conflictos, como cruces de horarios o aulas sobreasignadas. Véase [Verificación de conflictos de programación](#3-verificación-de-conflictos-de-programación).
+4. **Publicación oficial:** Una vez validado, se publica el cronograma autorizado para conocimiento de tutores y estudiantes. Véase [Publicación del cronograma autorizado](#4-publicación-del-cronograma-autorizado).
+5. **Gestión de cambios:** Se comunican oficialmente las modificaciones posteriores, como postergaciones o cambios de aula. Véase [Comunicación de modificaciones](#5-comunicación-de-modificaciones).
+
 ## 1. Registro de fechas y aulas
 
 Para organizar el cronograma de pruebas se debe registrar la información necesaria para identificar cuándo y dónde se realizará cada evaluación.
