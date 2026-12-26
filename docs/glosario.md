@@ -1,16 +1,21 @@
 # Glosario
 
-| Término | Definición |
+| Termino | Definicion |
 |---|---|
 | **Administrador** | Rol responsable de la administración técnica y funcional de la plataforma. Gestiona cuentas, roles, permisos y parámetros, y autoriza la publicación oficial de resultados y las planillas de ingreso directo. |
-| **Cuadro de mérito** | Relación ordenada de participantes de un área y grado según su calificación final. Incluye la posición y los datos necesarios para identificar los resultados oficiales; los criterios de desempate deben ser definidos por la organización. |
-| **Coordinador** | Rol encargado del seguimiento operativo de las áreas asignadas, los cronogramas, las aulas y los avisos autorizados. También revisa resultados y gestiona la generación o impresión de certificados según sus permisos. |
+| **Área de competencia** | Disciplina o área en la que los participantes pueden inscribirse para competir en la Olimpiada Científica FNI, de acuerdo con los grados y categorías establecidos. |
 | **Constancia de inscripción** | Documento que acredita que la inscripción de un participante fue confirmada. Su emisión está prevista en los requerimientos del sistema y debe realizarse conforme al procedimiento aprobado por la organización. |
+| **Coordinador** | Rol encargado del seguimiento operativo de las áreas asignadas, los cronogramas, las aulas y los avisos autorizados. También revisa resultados y gestiona la generación o impresión de certificados según sus permisos. |
 | **Credencial digital** | Acreditación electrónica prevista para identificar al participante y su inscripción. Su formato, datos obligatorios y mecanismo de verificación están pendientes de aprobación; no se presupone que exista un código QR implementado. |
+| **Cuadro de mérito** | Relación ordenada de participantes de un área y grado según su calificación final. Incluye la posición y los datos necesarios para identificar los resultados oficiales; los criterios de desempate deben ser definidos por la organización. |
 | **Delegación** | Grupo de participantes de una misma unidad educativa cuya inscripción es gestionada conjuntamente por un director o tutor responsable. Cada estudiante debe cumplir individualmente los requisitos y validaciones aplicables. |
 | **Director (rol por confirmar)** | Persona que puede actuar como responsable de una unidad educativa o de una delegación en el proceso de inscripción. La documentación menciona su intervención, pero no confirma que sea un rol de usuario de la plataforma ni define sus permisos. |
 | **Evaluador** | Rol encargado de registrar las calificaciones de los participantes en las pruebas. Los resultados registrados pasan por revisión y autorización antes de su publicación oficial. |
+| **Fase** | Etapa del desarrollo de la Olimpiada, que comprende actividades como la inscripción y validación, las pruebas clasificatorias y la prueba final, según el reglamento. |
 | **Ingreso directo (también denominado ingreso libre)** | Beneficio de acceso a la Facultad Nacional de Ingeniería para los participantes que cumplen las condiciones establecidas en el reglamento y la convocatoria correspondiente. Los requisitos institucionales y el procedimiento definitivo deben verificarse para cada edición. |
+| **Inscripción** | Proceso mediante el cual un estudiante registra sus datos, grado y áreas de competencia para participar en la Olimpiada. Puede realizarse individualmente o por delegación y está sujeto a los requisitos y validaciones correspondientes. |
 | **Medallero General de Colegios** | Clasificación de las unidades educativas según las medallas obtenidas en una edición de la Olimpiada. La documentación del Trofeo Rotatorio ordena los colegios por medallas de oro, plata y bronce, y contempla las menciones de honor como último criterio de desempate. |
 | **Mención de honor** | Reconocimiento que puede otorgarse a participantes o colegios conforme a los criterios definidos para una edición. La organización debe establecer sus condiciones; en el desempate del Medallero General se considera después de las medallas de oro, plata y bronce. |
+| **Olimpiada** | Competencia académica organizada por la Facultad Nacional de Ingeniería y dirigida a estudiantes de secundaria, en la que participan en distintas áreas de competencia. |
+| **Participante** | Estudiante de secundaria que se inscribe para competir en una o más áreas de la Olimpiada, cumpliendo los requisitos establecidos en la convocatoria correspondiente. |
 | **Tutor** | Persona responsable de acompañar o gestionar la inscripción de uno o varios estudiantes, individualmente o por delegación. Según los permisos definidos, puede consultar comprobantes y descargar certificados de los estudiantes bajo su responsabilidad. |
