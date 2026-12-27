@@ -24,7 +24,16 @@ Todas las pruebas son presenciales.
 - Ser estudiante de una unidad educativa y estar en un curso permitido para el área elegida.
 - Ser inscrito por el director o tutor de su unidad educativa.
 - Inscribirse como máximo en **3 áreas** (límite por estudiante).
-- Pagar el costo de inscripción de **Bs. 20 por estudiante y por área**.
+- Pagar el costo de inscripción según el área y la unidad de cobro correspondiente:
+
+| Área | Costo | Unidad de cobro |
+| --- | ---: | --- |
+| Programación | Bs 30 | Por estudiante |
+| Redes y Ciberseguridad | Bs 30 | Por estudiante |
+| Robótica | Bs 25 | Por equipo |
+| Química | Bs 20 por prueba; Bs 40 si participa en ambas pruebas | Por estudiante y por prueba |
+| Demás áreas | Bs 20 | Por estudiante y por área |
+
 - Inscribirse dentro del plazo definido en la convocatoria de cada área.
 
 ## 4. Datos que se deben ingresar
@@ -45,7 +54,7 @@ Además se indica el **área** (y la categoría o nivel, si corresponde) en la q
 2. **Verificar el área y el curso.** Comprobar que el curso corresponde al área (ver sección 2) y que no se superen las 3 áreas por estudiante.
 3. **Llenar el formulario de inscripción.** El director o tutor completa el formulario de cada área en <https://ocytfni.sistemas.edu.bo>. También se puede entrar con el código QR de la convocatoria, que da acceso al formulario.
 4. **Inscribirse en la secretaría del área.** Seguir el procedimiento de la convocatoria del área, en el lugar indicado en la sección 6, dentro del plazo y en los horarios de atención.
-5. **Pagar el costo de inscripción.** Son Bs. 20 por estudiante y por área. Si hay dudas sobre cómo se realiza el pago, consultar la convocatoria específica o la secretaría del área.
+5. **Pagar el costo de inscripción.** Consultar la [tabla de costos de la sección 3](#3-requisitos-para-participar) para conocer el importe según el área y la unidad de cobro. Para conocer el método de pago y la validación del comprobante, consultar [pagos-y-comprobantes.md](pagos-y-comprobantes.md).
 6. **Presentarse a la prueba.** Asistir en la fecha, hora y lugar indicados. Los responsables de cada área comunican las aulas o laboratorios antes de la prueba.
 
 ## 6. Dónde se inscribe en cada área
