@@ -1,8 +1,8 @@
 name: Deploy
 
+# Ejecución manual: volver a activar en push cuando existan pasos reales de despliegue.
 on:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:
