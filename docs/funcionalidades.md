@@ -64,7 +64,7 @@ Cada área puede tener requisitos de participación, categorías, modalidades de
 
 Se contempla el cálculo del costo de inscripción según la cantidad de áreas seleccionadas por cada estudiante.
 
-La documentación de referencia establece un monto de Bs 20 por estudiante y por área para la convocatoria FNI 2026.
+El costo de inscripción depende del área y de su unidad de cobro. Para consultar la tabla de costos vigente, véase [Pagos y comprobantes](pagos-y-comprobantes.md).
 
 Las funcionalidades propuestas incluyen:
 
@@ -121,7 +121,7 @@ ChuspaOlimpiada está concebido como una plataforma web accesible mediante un na
 
 El objetivo es centralizar la información y facilitar los procesos administrativos relacionados con la Olimpiada Científica FNI.
 
-La arquitectura técnica y los detalles de implementación todavía requieren definición.
+El stack tecnológico definido para el proyecto está compuesto por Django, Bootstrap, HTMX y PostgreSQL. Los detalles de implementación todavía requieren definición.
 
 ## 9. Estado de las funcionalidades
 
@@ -150,5 +150,6 @@ Las funcionalidades identificadas constituyen una base para orientar el desarrol
 - [Requerimientos del proyecto](requerimientos.md)
 - [Inscripciones y pagos](inscripciones.md)
 - [Organización y cronograma](organizacion-cronograma.md)
-- [Tipos de pruebas](docs/tipos-de-prueba.md)
+- [Tipos de pruebas](tipos-de-prueba.md)
+- [Pagos y comprobantes](pagos-y-comprobantes.md)
 - [Reglamento](REGULATION.md)
