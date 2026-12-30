@@ -20,7 +20,7 @@ jobs:
       - name: Inicializar CodeQL
         uses: github/codeql-action/init@v4
         with:
-          languages: javascript-typescript
+          languages: python
 
       - name: Análisis de CodeQL
         uses: github/codeql-action/analyze@v4
